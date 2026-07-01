@@ -1,0 +1,298 @@
+.page {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #060d1e 0%, #050814 100%);
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 5rem 1.5rem 3rem;
+}
+
+.sidebar {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.profileCard {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 2rem;
+  padding: 2rem 1.75rem;
+  text-align: center;
+}
+
+.avatar {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 2px solid rgba(98, 152, 255, 0.35);
+  box-shadow: 0 24px 60px rgba(7, 14, 30, 0.35);
+}
+
+.profileCard h1 {
+  margin: 1.5rem 0 0.25rem;
+  font-size: 2.2rem;
+}
+
+.profileCard p {
+  margin: 0;
+  color: #9fb3d1;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+}
+
+.panel {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 2rem;
+  padding: 1.75rem;
+}
+
+.panel h2 {
+  margin: 0 0 1.4rem;
+  font-size: 1.05rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #9dc1ff;
+}
+
+.panel ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1.1rem;
+}
+
+.panel li {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.panel li span {
+  color: #7f98c3;
+  font-size: 0.9rem;
+}
+
+.panel li strong {
+  color: #eef4ff;
+  line-height: 1.6;
+}
+
+.skillList {
+  display: grid;
+  gap: 1rem;
+}
+
+.skillItem {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.skillLabel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #eef4ff;
+  font-size: 0.95rem;
+}
+
+.skillBar {
+  height: 0.55rem;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.skillBar div {
+  height: 100%;
+  background: linear-gradient(90deg, #51b7ff, #1d75ff);
+  border-radius: 999px;
+}
+
+.content {
+  display: grid;
+  gap: 2.25rem;
+}
+
+.introCard {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 2rem;
+  padding: 2rem;
+}
+
+.introText {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.9;
+  color: #cad4ea;
+}
+
+.sectionBlock {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.sectionHeader {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 0.9rem;
+}
+
+.sectionHeader h2 {
+  margin: 0;
+  font-size: 2.2rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #b6c8ff;
+}
+
+.timeline {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.timelineItem {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+}
+
+.timelineDot {
+  width: 14px;
+  height: 14px;
+  margin-top: 0.75rem;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #64b8ff, #2175ff);
+  box-shadow: 0 0 0 6px rgba(35, 83, 191, 0.08);
+}
+
+.timelineContent {
+  padding: 1.6rem 1.75rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 1.75rem;
+}
+
+.timelineTitle {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.timelineTitle h3 {
+  margin: 0;
+  color: #fff;
+  font-size: 1.2rem;
+}
+
+.timelineTitle p {
+  margin: 0.35rem 0 0;
+  color: #7c94bf;
+}
+
+.timelineTitle span {
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #a2c2ff;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.timelineContent ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.timelineContent li {
+  color: #c2d0eb;
+  line-height: 1.8;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.timelineContent li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  top: 0.25rem;
+  color: #69baff;
+}
+
+.educationGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.eduCard {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1.8rem;
+  padding: 1.75rem;
+}
+
+.eduHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.eduHeading strong {
+  display: block;
+  color: #eef3ff;
+  font-size: 1.05rem;
+}
+
+.eduHeading p {
+  margin: 0.4rem 0 0;
+  color: #90a6c4;
+}
+
+.eduPeriod {
+  margin-top: 1.4rem;
+  color: #9ab1d3;
+}
+
+@media (max-width: 1100px) {
+  .main {
+    grid-template-columns: 1fr;
+  }
+
+  .educationGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding: 4rem 1rem 2rem;
+  }
+
+  .timelineItem {
+    grid-template-columns: 1fr;
+  }
+
+  .timelineDot {
+    margin: 0 auto;
+  }
+
+  .timelineTitle {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

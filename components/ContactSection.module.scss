@@ -1,0 +1,74 @@
+.contact {
+  background: #061320;
+  color: #e8effa;
+}
+
+.sectionLabel {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.65rem 0.95rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #90c9ff;
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  font-size: 0.8rem;
+}
+
+.heading {
+  margin-top: 1rem;
+  font-size: clamp(2.3rem, 3vw, 3.3rem);
+  line-height: 1.05;
+}
+
+.text {
+  margin-top: 1.5rem;
+  color: #b9c7d9;
+  line-height: 1.8;
+}
+
+.infoCard {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 2rem;
+  padding: 2rem;
+  min-height: 450px;
+}
+
+.contactList {
+  margin-top: 2rem;
+  display: grid;
+  gap: 1.4rem;
+}
+
+.contactList strong {
+  display: block;
+  color: #f7fbff;
+  font-size: 0.97rem;
+  margin-bottom: 0.35rem;
+}
+
+.contactList p {
+  margin: 0;
+  color: #b8c7db;
+  line-height: 1.65;
+}
+
+.form {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 2rem;
+  padding: 2rem;
+}
+
+.error {
+  display: block;
+  margin-top: 0.5rem;
+  color: #ff9f9f;
+  font-size: 0.9rem;
+}
+
+.status {
+  margin-top: 1rem;
+  color: #ace6b3;
+}

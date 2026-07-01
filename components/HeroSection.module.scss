@@ -1,0 +1,101 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  color: #f7f9ff;
+  padding-top: 2rem;
+  display: flex;
+  align-items: center;
+  background: radial-gradient(circle at top left, rgba(49, 109, 255, 0.14), transparent 22%),
+    radial-gradient(circle at 20% 15%, rgba(255, 255, 255, 0.05), transparent 30%),
+    linear-gradient(180deg, #050e20 0%, #071421 100%);
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 95% 10%, rgba(59, 126, 255, 0.12), transparent 20%),
+    radial-gradient(circle at 80% 60%, rgba(22, 85, 207, 0.16), transparent 14%);
+  pointer-events: none;
+}
+
+.hero > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.label {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #96c6ff;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+.title {
+  margin-top: 1.2rem;
+  font-size: clamp(3rem, 5vw, 5rem);
+  line-height: 0.95;
+}
+
+.title span {
+  color: #65a8ff;
+}
+
+.subtitle {
+  margin-top: 0.7rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.05;
+  color: #d8e6ff;
+}
+
+.description {
+  margin-top: 1.75rem;
+  color: #c5d0ea;
+  max-width: 36rem;
+  font-size: 1.05rem;
+}
+
+.heroImageWrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2rem;
+  box-shadow: 0 40px 90px rgba(0, 0, 0, 0.35);
+}
+
+.heroImageWrapper img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.heroBadge {
+  position: absolute;
+  bottom: 1.75rem;
+  right: 1.75rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 190px;
+  padding: 1rem 1.25rem;
+  border-radius: 1.4rem;
+  background: rgba(19, 56, 114, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #e7f4ff;
+  font-weight: 500;
+}
+
+.heroBadge p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.heroBadge span {
+  margin-left: 0.8rem;
+  font-size: 0.85rem;
+  color: #95c6ff;
+}

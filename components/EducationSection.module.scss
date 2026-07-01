@@ -1,0 +1,80 @@
+.education {
+  background: #081324;
+  color: #e9eef7;
+}
+
+.sectionLabel {
+  display: inline-flex;
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  color: #88c5ff;
+  font-size: 0.8rem;
+}
+
+.heading {
+  margin-top: 1rem;
+  font-size: clamp(2rem, 3vw, 3.4rem);
+  line-height: 1.05;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1.8rem;
+  padding: 2rem;
+  min-height: 280px;
+}
+
+.cardHeader {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.iconWrapper {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 18px;
+  background: rgba(120, 192, 255, 0.16);
+  color: #97c3ff;
+}
+
+.card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 0.35rem;
+}
+
+.institution {
+  margin: 0;
+  color: #b9cadf;
+}
+
+.period {
+  margin-top: 1rem;
+  color: #90a8c8;
+  font-weight: 500;
+}
+
+.description {
+  margin-top: 1rem;
+  color: #c2cedf;
+}
+
+.statCard {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 1.5rem;
+  padding: 1.75rem 1.5rem;
+  text-align: center;
+}
+
+.statCard h3 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.statCard p {
+  color: #b4c0d9;
+}
