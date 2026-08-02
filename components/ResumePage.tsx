@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import Navbar from './Navbar';
-import profileImage from '../public/images/profile.svg';
+// import profileImage from '../public/images/profile.svg';
 import styles from './ResumePage.module.scss';
 
 const skills = [
@@ -93,7 +93,7 @@ export default function ResumePage() {
         <aside className={styles.sidebar}>
           <div className={styles.profileCard}>
             <div className={styles.avatar}>
-              <Image src={profileImage} alt="Seema Devi" />
+              {/* <Image src={profileImage} alt="Seema Devi" /> */}
             </div>
             <h1>Seema Devi</h1>
             <p>Web Designer</p>
