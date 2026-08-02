@@ -7,23 +7,39 @@ import styles from './ExperienceSection.module.scss';
 
 const experience = [
   {
-    title: 'Frontend Developer',
-    company: 'TechWave Solutions',
-    period: '2022 - Present',
+    period: '2025 — 2026',
+    title: 'Web Designer',
+    company: 'KDS Tech Solutions',
     bullets: [
-      'Built responsive web apps with Next.js and Bootstrap.',
-      'Improved load speed by 32% through performance optimizations.',
-      'Led UI system design and component reuse for multiple products.',
+      'Analyzed client feedback to resolve design issues and improve UI.',
+      'Designed dashboards and interactive data visualizations.',
+      'Used AI tools like Cursor to enhance development speed and efficiency.',
     ],
   },
   {
-    title: 'UI Developer',
-    company: 'Creative Studio',
-    period: '2020 - 2022',
+    period: '2022 — 2025',
+    title: 'Web Designer',
+    company: 'Toxsl Technologies Pvt. Ltd.',
     bullets: [
-      'Designed user-friendly dashboards and CMS interfaces.',
-      'Collaborated cross-functionally with designers and QA.',
-      'Implemented accessibility improvements and QA workflows.',
+      'Designing visually appealing and user-friendly website layouts.',
+      'Developing and implementing website graphics, icons, and other visual elements.',
+      'Collaborating with developers to ensure design compatibility.',
+    ],
+  },
+  {
+    period: '2021 — 2022',
+    title: 'Web Designer (Intern)',
+    company: 'Pixlerlab',
+    bullets: [
+      'Assisting in the design and development of websites while learning new tools and responsive design principles.',
+    ],
+  },
+  {
+    period: 'Feb 2021 — Aug 2021',
+    title: 'Graphic Designer (Intern)',
+    company: 'Omninos Solutions',
+    bullets: [
+      'Creating visual content such as logos, flyers, etc., and learning professional design techniques.',
     ],
   },
 ];
@@ -42,22 +58,19 @@ export default function ExperienceSection() {
         <div className="row gy-4">
           {experience.map((item) => (
             <motion.div
-              key={item.title}
+              key={`${item.company}-${item.period}`}
               className="col-lg-6"
-              whileHover={{ y: -6 }}
+              whileHover={{ y: -8 }}
               transition={{ duration: 0.25 }}
             >
               <article className={styles.card}>
+                <span className={styles.dateBadge}>{item.period}</span>
                 <div className={styles.cardHeader}>
-                  <span className={styles.iconWrapper}>
-                    <FontAwesomeIcon icon={faBriefcase} />
-                  </span>
                   <div>
                     <h3>{item.title}</h3>
                     <p className={styles.company}>{item.company}</p>
                   </div>
                 </div>
-                <p className={styles.period}>{item.period}</p>
                 <ul className={styles.bullets}>
                   {item.bullets.map((line) => (
                     <li key={line}>{line}</li>

@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="container py-4">
         <div className="row justify-content-between align-items-center g-3">
           <div className="col-auto">
-            <p className={styles.copyright}>&copy; 2025 Seema Devi. All rights reserved.</p>
+            <p className={styles.copyright}>&copy; 2026 Seema Devi. All rights reserved.</p>
           </div>
           <div className="col-auto">
             <nav className={styles.navFooter}>

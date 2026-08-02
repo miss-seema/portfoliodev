@@ -1,30 +1,71 @@
-.stats {
+.expertise {
   background: #061222;
 }
 
+.sectionHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2.5rem;
+}
+
+.sectionHeader h2 {
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  color: #f4f7ff;
+  margin-bottom: 0.8rem;
+}
+
+.underline {
+  width: 6rem;
+  height: 0.35rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #7fa7ff, #83e0ff);
+}
+
 .card {
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(255, 255, 255, 0.04);
   border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 1.5rem;
+  border-radius: 1.75rem;
   padding: 2rem 1.5rem;
   text-align: center;
-  min-height: 170px;
-  transition: transform 0.25s ease, border-color 0.25s ease;
+  min-height: 210px;
+  transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
 }
 
 .card:hover {
-  border-color: rgba(91, 143, 255, 0.45);
+  transform: translateY(-10px);
+  border-color: rgba(93, 154, 255, 0.55);
+  background: rgba(255, 255, 255, 0.08);
 }
 
-.card h3 {
-  font-size: 2.2rem;
-  margin-bottom: 0.75rem;
-  color: #ffffff;
+.iconWrapper {
+  width: 3.5rem;
+  height: 3.5rem;
+  margin: 0 auto 1.25rem;
+  display: grid;
+  place-items: center;
+  border-radius: 1rem;
+    background: rgb(255 255 255);
+    color: #95c7ff;
+    font-size: 1.35rem;
+    overflow: hidden;
 }
 
-.card p {
-  color: #a9b5cf;
-  font-size: 0.95rem;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
+.skillLabel {
+  margin-bottom: 1rem;
+  color: #d7e2ff;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.skillValue {
+  color: #7cc4ff;
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+@media (max-width: 767.98px) {
+  .sectionHeader {
+    align-items: flex-start;
+  }
 }

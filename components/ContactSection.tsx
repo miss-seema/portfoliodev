@@ -82,11 +82,11 @@ export default function ContactSection() {
               <div className={styles.contactList}>
                 <div>
                   <strong>Email</strong>
-                  <p>seema.dev@gmail.com</p>
+                  <p>dseema530@gmail.com</p>
                 </div>
                 <div>
                   <strong>Phone</strong>
-                  <p>+91 98765 43210</p>
+                  <p>+91 9996684386</p>
                 </div>
                 <div>
                   <strong>Location</strong>

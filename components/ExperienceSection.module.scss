@@ -15,46 +15,81 @@
   margin-top: 1rem;
   font-size: clamp(2rem, 3vw, 3.4rem);
   line-height: 1.05;
+  color: #f4f8ff;
 }
 
 .card {
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.09);
-  border-radius: 1.8rem;
-  padding: 2rem;
-  min-height: 320px;
+  position: relative;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 2rem;
+  padding: 2.2rem 2rem 1.8rem;
+  min-height: 300px;
+  overflow: hidden;
+  transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(126, 172, 255, 0.4);
+}
+
+.dateBadge {
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  background: rgba(72, 104, 148, 0.22);
+  color: #b2c7ff;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
 }
 
 .cardHeader {
   display: flex;
-  gap: 1rem;
-  align-items: center;
-}
-
-.iconWrapper {
-  display: grid;
-  place-items: center;
-  width: 54px;
-  height: 54px;
-  border-radius: 18px;
-  background: rgba(27, 75, 228, 0.18);
-  color: #75b5ff;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-top: 2.2rem;
 }
 
 .card h3 {
   font-size: 1.4rem;
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.25rem;
 }
 
 .company {
-  color: #9fb9d9;
+  color: #78a8ff;
   margin: 0;
+  font-weight: 600;
 }
 
-.period {
-  margin-top: 1rem;
-  color: #8a9abb;
-  font-weight: 500;
+.bullets {
+  margin-top: 1.5rem;
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.95rem;
+}
+
+.bullets li {
+  color: #d3daf0;
+  padding-left: 1.6rem;
+  position: relative;
+  line-height: 1.75;
+}
+
+.bullets li::before {
+  content: '◉';
+  position: absolute;
+  left: 0;
+  top: 0.35rem;
+  color: #68a0ff;
+  font-size: 0.7rem;
 }
 
 .bullets {

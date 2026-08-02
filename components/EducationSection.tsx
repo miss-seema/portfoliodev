@@ -20,12 +20,12 @@ const education = [
   },
 ];
 
-const stats = [
-  { label: 'Happy Clients', value: '50+' },
-  { label: 'Projects Completed', value: '120+' },
-  { label: 'Years Experience', value: '4+' },
-  { label: 'Certificates', value: '1k+' },
-];
+// const stats = [
+//   { label: 'Happy Clients', value: '50+' },
+//   { label: 'Projects Completed', value: '120+' },
+//   { label: 'Years Experience', value: '4+' },
+//   { label: 'Certificates', value: '1k+' },
+// ];
 
 export default function EducationSection() {
   return (
@@ -58,7 +58,7 @@ export default function EducationSection() {
           ))}
         </div>
 
-        <div className="row row-cols-1 row-cols-md-4 g-3 mt-4">
+        {/* <div className="row row-cols-1 row-cols-md-4 g-3 mt-4">
           {stats.map((item) => (
             <motion.div key={item.label} whileHover={{ y: -4 }} transition={{ duration: 0.25 }}>
               <div className={styles.statCard}>
@@ -67,7 +67,7 @@ export default function EducationSection() {
               </div>
             </motion.div>
           ))}
-        </div>
+        </div> */}
       </div>
     </section>
   );

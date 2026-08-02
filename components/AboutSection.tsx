@@ -1,10 +1,16 @@
 'use client';
 
-'use client';
-
 import Image from 'next/image';
 import { motion } from 'framer-motion';
-import laptopImage from '../public/images/laptop.svg';
+import { LaptopImage } from '../src/assets';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import {
+  faUser,
+  faMapPin,
+  faEnvelope,
+  faSuitcase,
+  faDownload,
+} from '@fortawesome/free-solid-svg-icons';
 import styles from './AboutSection.module.scss';
 
 export default function AboutSection() {
@@ -14,42 +20,65 @@ export default function AboutSection() {
         <div className="row align-items-center gy-5">
           <div className="col-lg-6 order-lg-2">
             <motion.div
-              className={styles.card}
+              className={styles.imageCard}
               initial={{ opacity: 0, y: 40 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8 }}
             >
-              <div className={styles.imageWrap}>
-                <Image src={laptopImage} alt="Coding workspace" />
+              <div className={styles.imageWrapper}>
+                <Image src={LaptopImage} alt="Coding workspace" className={styles.image} />
               </div>
-              <div className={styles.featureDetails}>
-                <span>Professional Web Design</span>
-                <p>Delivering polished, responsive interfaces and accessible experiences that convert visitors into customers.</p>
-                <div className={styles.detailList}>
-                  <div>
-                    <strong>4+</strong>
-                    <span>Years experience</span>
-                  </div>
-                  <div>
-                    <strong>120+</strong>
-                    <span>Projects completed</span>
-                  </div>
-                </div>
+              <div className={styles.experienceBadge}>
+                <strong>4+</strong>
+                <span>Years of Exp</span>
               </div>
             </motion.div>
           </div>
 
           <div className="col-lg-6 order-lg-1">
-            <div className={styles.content}>
-              <span className={styles.sectionLabel}>About Me</span>
-              <h2 className={styles.headline}>I build premium frontend experiences that feel fast and modern.</h2>
-              <p className={styles.text}>I’m a frontend developer with a strong focus on creating scalable web apps, improved accessibility, and performance-first UI systems. I bring design-driven thinking and production-ready code to every project.</p>
-              <ul className={styles.list}>
-                <li>Clean, reusable component architecture</li>
-                <li>Pixel-perfect responsive design</li>
-                <li>SEO-ready markup with fast interactions</li>
-              </ul>
+            <div className={styles.info}>
+              <span className={styles.sectionLabel}>Who Am I?</span>
+              <h2 className={styles.title}>Crafting Modern Web Experiences
+</h2>
+              <p className={styles.description}>
+                Detail-oriented Frontend Developer and Web Designer with 4+ years of experience in building responsive, user-friendly websites. Skilled in modern web technologies and design principles, with a strong focus on performance, usability, and clean code. A collaborative team player with excellent problem-solving abilities.
+              </p>
+
+              <div className={styles.contactGrid}>
+                <div className={styles.contactItem}>
+                  <FontAwesomeIcon icon={faUser} />
+                  <div>
+                    <span>Name</span>
+                    <strong>Seema Devi</strong>
+                  </div>
+                </div>
+                <div className={styles.contactItem}>
+                  <FontAwesomeIcon icon={faEnvelope} />
+                  <div>
+                    <span>Email</span>
+                    <strong>dseema530@gmail.com</strong>
+                  </div>
+                </div>
+                <div className={styles.contactItem}>
+                  <FontAwesomeIcon icon={faMapPin} />
+                  <div>
+                    <span>Location</span>
+                    <strong>#150 Bhagwanpur, dera bassi, SAS Nagar Mohali</strong>
+                  </div>
+                </div>
+                <div className={styles.contactItem}>
+                  <FontAwesomeIcon icon={faSuitcase} />
+                  <div>
+                    <span>Full Time</span>
+                    <strong>Available</strong>
+                  </div>
+                </div>
+              </div>
+
+              <a href="/frontendseemacv.pdf" className="btn btn-primary btn-lg mt-4" download>
+                <FontAwesomeIcon icon={faDownload} className="me-2" /> Download CV
+              </a>
             </div>
           </div>
         </div>

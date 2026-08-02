@@ -7,7 +7,7 @@ import ExperienceSection from '../components/ExperienceSection';
 import EducationSection from '../components/EducationSection';
 import ContactSection from '../components/ContactSection';
 import Footer from '../components/Footer';
-import heroImage from '../public/images/hero.svg';
+import {heroImage} from '../src/assets';
 
 export default function Home() {
   return (
