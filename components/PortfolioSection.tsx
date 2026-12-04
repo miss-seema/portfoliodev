@@ -4,7 +4,7 @@
 
 import Image from 'next/image';
 import { motion } from 'framer-motion';
-import { Project1, Project2, Project3, Project4 } from '../src/assets';
+import { Project1, Project2, Project3, Project4, Project5 } from '../src/assets';
 import styles from './PortfolioSection.module.scss';
 
 const projects = [
@@ -35,6 +35,13 @@ const projects = [
     badge: "New",
     image: Project4,
     link: "https://voltique-lyart.vercel.app/",
+  },
+   {
+    title: "Dabbaroti",
+    category: "React.js Web",
+    badge: "New",
+    image: Project5,
+    link: "https://dabbaroti.com",
   },
 ];
 
